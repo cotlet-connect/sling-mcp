@@ -104,6 +104,78 @@ python3 sling_agent.py tools     # list Cotlet.dev tools
 python3 sling_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Sling
+
+These are real jobs Sling users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Sling account.
+
+### Schedule and open shifts
+
+#### Can AI copy last week's Sling schedule to next week and fix the gaps?
+
+Partly. Sling copies shifts from one week to the next on its own. With Cotlet, your agent copies the week and then lists shifts that clash with approved time off and positions with no one assigned. Nothing changes until you say yes.
+
+Ask your agent: "Copy last week's Sling schedule to next week, then list shifts that conflict with approved time off and positions with no one assigned."
+
+As an API endpoint: Yes. Save the gap check as an endpoint in Cotlet and call it every Thursday from n8n, Make or a script to see next week's holes early.
+
+#### Can AI auto-assign next week's open shifts in Sling and show me the result before it is published?
+
+Partly. Sling has an Auto-assign tool for open shifts. With Cotlet, your agent runs it for next week, shows who got which shift and keeps the schedule unpublished. Nothing changes until you say yes.
+
+Ask your agent: "Auto-assign next week's open shifts in Sling using availability and show me the result before it is published."
+
+### Time off and tasks
+
+#### Can AI go through all pending Sling time off requests, show which clash with the schedule and which I can approve safely?
+
+Yes. With Cotlet, ChatGPT or Claude reads the pending requests under Time off in Sling, checks each against the schedule and marks the ones that clash. Nothing changes until you say yes to the approvals.
+
+Ask your agent: "List all pending Sling time off requests, which ones conflict with the schedule, and which I can approve safely. Approve nothing yet."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet that returns pending requests with their conflicts, and call it every morning from n8n, Make or a script.
+
+#### Can AI create tomorrow's opening checklist as tasks in Sling and show who has not finished yesterday's tasks?
+
+Yes. Sling has Tasks for checklists and your team. With Cotlet, your agent creates tomorrow's opening checklist as tasks for the opener and lists who has not completed yesterday's. Nothing is created until you say yes.
+
+Ask your agent: "Create tomorrow's opening checklist as Sling tasks for the opener and show me who has not completed yesterday's tasks."
+
+As an API endpoint: Yes. Save the check of unfinished tasks as an endpoint in Cotlet and call it every evening from n8n, Make or a script.
+
+### Timesheets and Toast
+
+#### How do I find duplicate clock ins between Sling and Toast this pay period?
+
+Yes. With Cotlet, your agent reads this pay period's timesheets in Sling and lists the rows where a scheduled time and a clock in both exist for the same person and day, the likely duplicates when Toast is connected.
+
+Ask your agent: "Find Sling timesheet rows this pay period where a scheduled time and a clock in both exist for the same person and day and list the likely duplicates."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet that returns likely duplicates per person and day, and call it before each payroll from n8n, Make or a script.
+
+#### How do I check which remote clock ins in Sling did not reach Toast timesheets this week?
+
+Yes. With Cotlet, your agent opens the Toast integration status in Sling and lists employees whose remote clock ins did not reach Toast timesheets this week. It only reads and changes nothing.
+
+Ask your agent: "Check the Toast integration status in Sling and list employees whose remote clock ins did not reach Toast timesheets this week."
+
+### Payroll and labor cost
+
+#### How do I export this pay period's Sling timesheets as a CSV for my payroll provider and see who has overtime?
+
+Yes. Sling can export timesheets for payroll from its Payroll export. With Cotlet, your agent runs the export for the pay period, gives you the CSV and lists the people with overtime.
+
+Ask your agent: "Export this pay period's Sling timesheets as a CSV for my payroll provider and list the people with overtime."
+
+As an API endpoint: Yes. Save the export as an endpoint in Cotlet that returns hours per person as JSON, and call it each pay period from n8n, Make or a script.
+
+#### Can AI compare my scheduled labor cost in Sling with projected sales and show which days are over my labor percent?
+
+Partly. Sling's projected sales forecasting works with the Toast integration. With Cotlet, your agent reads next week's scheduled labor cost and projected sales and lists the days over the labor percent you give it.
+
+Ask your agent: "Compare next week's scheduled labor cost in Sling with projected sales and tell me which days are over 30 percent labor."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet that returns labor cost against sales per day, and call it every week from n8n, Make or a script.
+
 ## Questions from Sling users
 
 **Does Sling have an API?**
