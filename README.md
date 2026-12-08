@@ -112,7 +112,7 @@ These are real jobs Sling users asked about. Cotlet lets ChatGPT, Claude or any 
 
 #### Can AI copy last week's Sling schedule to next week and fix the gaps?
 
-Partly. Sling copies shifts from one week to the next on its own. With Cotlet, your agent copies the week and then lists shifts that clash with approved time off and positions with no one assigned. Nothing changes until you say yes.
+Partly. Sling copies shifts from one week to the next on its own. With Cotlet, your agent copies the week, then lists shifts that clash with approved time off and positions with no one assigned. Choosing who covers each gap is your call, so Cotlet only fills it once you name the person. Nothing is changed until you say yes.
 
 Ask your agent: "Copy last week's Sling schedule to next week, then list shifts that conflict with approved time off and positions with no one assigned."
 
@@ -120,7 +120,7 @@ As an API endpoint: Yes. Save the gap check as an endpoint in Cotlet and call it
 
 #### Can AI auto-assign next week's open shifts in Sling and show me the result before it is published?
 
-Partly. Sling has an Auto-assign tool for open shifts. With Cotlet, your agent runs it for next week, shows who got which shift and keeps the schedule unpublished. Nothing changes until you say yes.
+Yes. Sling has an Auto-assign tool for open shifts. With Cotlet, your agent runs it for next week, shows who got which shift and keeps the schedule unpublished until you have looked. Nothing is assigned or published until you say yes. After that it does the whole run for you.
 
 Ask your agent: "Auto-assign next week's open shifts in Sling using availability and show me the result before it is published."
 
